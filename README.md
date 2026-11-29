@@ -1,4 +1,4 @@
-# Labbayk – Omra et Hajj
+# Ziyara – Omra et Hajj
 
 Le compagnon du pèlerin : la Omra et le Hajj étape par étape, les dou'as, la Qibla, le retour à l'hôtel et un bouton d'urgence. L'app fonctionne **sans internet**.
 
