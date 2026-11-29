@@ -1,9 +1,9 @@
-name: Publier l'APK
+name: Publier Ziyara
 
 on:
   push:
     branches: [main]
-    paths: ['labbayk.apk']
+    paths: ['labbayk.apk', 'Ziyara-Agence-Setup.exe']
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,9 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: v${{ github.run_number }}
-          name: Labbayk (version ${{ github.run_number }})
-          body: App Android Labbayk (Omra et Hajj). Téléchargez labbayk.apk ci-dessous.
-          files: labbayk.apk
+          name: Ziyara (version ${{ github.run_number }})
+          body: "Ziyara : labbayk.apk (application Android) et Ziyara-Agence-Setup.exe (logiciel Windows des agences)."
+          files: |
+            labbayk.apk
+            Ziyara-Agence-Setup.exe
           make_latest: true
